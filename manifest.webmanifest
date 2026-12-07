@@ -1,0 +1,21 @@
+{
+  "name": "MEMORA | دفتر خاطرات من",
+  "short_name": "MEMORA",
+  "description": "دفتر خاطرات شخصی، خصوصی و آفلاین",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ef",
+  "theme_color": "#f5f3ef",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
