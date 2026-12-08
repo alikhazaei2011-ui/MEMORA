@@ -1,10 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="g" x1="18" y1="12" x2="110" y2="118" gradientUnits="userSpaceOnUse"><stop stop-color="#829cff"/><stop offset="1" stop-color="#344db9"/></linearGradient><linearGradient id="p" x1="35" y1="25" x2="92" y2="101" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce5ff"/></linearGradient></defs>
-<rect x="4" y="4" width="120" height="120" rx="34" fill="url(#g)"/>
-<path d="M31 35c0-6.1 4.9-11 11-11h54v73H42c-6.1 0-11-4.9-11-11V35Z" fill="#fff" fill-opacity=".15"/>
-<path d="M39 31h57v70H48c-5 0-9-4-9-9V31Z" fill="url(#p)"/>
-<path d="M39 31v61c0 5 4 9 9 9h48" fill="none" stroke="#526fdb" stroke-width="4" stroke-linecap="round"/>
-<path d="M49 48h33M49 59h25M49 70h29" stroke="#7189db" stroke-width="4" stroke-linecap="round"/>
-<path d="m88 18 3.8 8.2L100 30l-8.2 3.8L88 42l-3.8-8.2L76 30l8.2-3.8L88 18Z" fill="#fff"/>
-<circle cx="99" cy="82" r="5" fill="#91a8ff"/>
-</svg>
+<defs><linearGradient id="bg" x1="18" y1="8" x2="111" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#8FAAFF"/><stop offset=".52" stop-color="#5579E9"/><stop offset="1" stop-color="#304BB5"/></linearGradient><linearGradient id="crystal" x1="35" y1="18" x2="96" y2="111" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".55" stop-color="#E8EEFF"/><stop offset="1" stop-color="#AFC4FF"/></linearGradient></defs>
+<rect x="3" y="3" width="122" height="122" rx="35" fill="url(#bg)"/><circle cx="64" cy="64" r="47" fill="#fff" fill-opacity=".07"/>
+<path d="M64 16C73 42 82 53 112 64C82 75 73 86 64 112C55 86 46 75 16 64C46 53 55 42 64 16Z" fill="url(#crystal)" stroke="#fff" stroke-opacity=".9" stroke-width="2"/>
+<path d="M64 16C59 42 59 86 64 112C69 86 69 42 64 16Z" fill="#7898f5" fill-opacity=".5"/><path d="M16 64C42 59 86 59 112 64C86 69 42 69 16 64Z" fill="#fff" fill-opacity=".42"/><path d="M64 64C58 70 55 86 64 112C73 86 70 70 64 64Z" fill="#5477df" fill-opacity=".25"/>
+<path d="m100 25 2.8 6.2L109 34l-6.2 2.8L100 43l-2.8-6.2L91 34l6.2-2.8L100 25Z" fill="#fff" fill-opacity=".95"/></svg>
