@@ -110,6 +110,18 @@ input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
  .hero-art>.gem-glow{width:82px!important;height:82px!important}
  .hero-copy{max-width:74%!important}
 }
+
+/* CRITICAL FIX: legacy selector hid every SVG child inside the hero artwork.
+   Restore SVG's native display for all nested paths, defs and shapes. */
+.hero-art{display:grid!important;visibility:visible!important;opacity:1!important}
+.hero-art>svg.hero-gem{display:block!important;visibility:visible!important;opacity:1!important}
+.hero-art>svg.hero-gem *{display:revert!important;visibility:visible!important;opacity:1!important}
+.hero-art>.gem-glow,.hero-art>.gem-orbit,.hero-art>.gem-orbit-b,.hero-art>.gem-twinkle{display:block!important;visibility:visible!important;opacity:1!important}
+@media(max-width:600px){
+ .hero-art{left:8px!important;top:50%!important;width:155px!important;height:165px!important;z-index:1!important}
+ .hero-art>svg.hero-gem{width:128px!important;height:128px!important}
+ .hero-copy{max-width:76%!important}
+}
 </style>
 </head>
 <body>
