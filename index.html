@@ -52,6 +52,19 @@ button,input,textarea,select{font-family:'Sora','Vazirmatn',sans-serif}.app{max-
 .hero-mark,.hero-mark *,.hero-art,.hero-art *{display:none!important;visibility:hidden!important}
 .brand .logo{font-size:0!important}
 .brand .logo svg{display:block!important;width:31px!important;height:31px!important}
+
+/* Premium faceted crystal artwork in the home hero */
+.hero-art{display:grid!important;visibility:visible!important;opacity:1!important;position:absolute;left:6%;top:50%;transform:translateY(-50%);width:220px;height:210px;place-items:center;z-index:1}
+.hero-gem{width:154px;height:154px;filter:drop-shadow(0 18px 22px #172e8055);animation:gemFloat 5s ease-in-out infinite}
+.gem-glow{position:absolute;width:125px;height:125px;border-radius:50%;background:#a9bcff66;filter:blur(28px)}
+.gem-orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;width:190px;height:190px;transform:rotate(-25deg) scaleY(.55)}
+.gem-orbit-b{width:150px;height:150px;transform:rotate(38deg) scaleY(.58);border-style:dashed;opacity:.65}
+.gem-twinkle{position:absolute;color:#fff;text-shadow:0 2px 12px #fff8}
+.twinkle-one{right:13px;top:24px;font-size:26px}.twinkle-two{left:18px;bottom:23px;font-size:19px}
+@keyframes gemFloat{0%,100%{translate:0 0;rotate:-5deg}50%{translate:0 -8px;rotate:4deg}}
+.brand .logo{background:radial-gradient(circle at 30% 20%,#8ca8ff,#4e6fe0 58%,#344bb3)!important;border:1px solid #ffffff70;box-shadow:0 9px 23px #4264d655!important}
+.brand .logo svg{width:37px!important;height:37px!important}
+@media(max-width:600px){.hero-art{left:-3px;width:126px;height:142px;opacity:.9}.hero-gem{width:103px;height:103px}.gem-orbit{width:119px;height:119px}.gem-orbit-b{width:94px;height:94px}.gem-glow{width:75px;height:75px}.twinkle-one{right:2px;top:15px;font-size:17px}.twinkle-two{left:5px;bottom:13px;font-size:14px}.hero-copy{max-width:76%}}
 </style>
 </head>
 <body>
@@ -59,7 +72,7 @@ button,input,textarea,select{font-family:'Sora','Vazirmatn',sans-serif}.app{max-
 <header class="top"><div class="brand"><div class="logo" aria-label="MEMORA"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11 13.5C11 10.46 13.46 8 16.5 8H34v29H16.5A5.5 5.5 0 0 1 11 31.5v-18Z" fill="white" fill-opacity=".18"/><path d="M15 12.5c0-2.49 2.01-4.5 4.5-4.5H36v29H19.5a4.5 4.5 0 0 1-4.5-4.5v-20Z" stroke="white" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 15.5h-2a3 3 0 0 0-3 3v13a5 5 0 0 0 5 5h19" stroke="white" stroke-width="2.5" stroke-linecap="round"/><path d="m25 15 1.8 4.2L31 21l-4.2 1.8L25 27l-1.8-4.2L19 21l4.2-1.8L25 15Z" fill="white"/></svg></div><div><h1>MEMORA</h1><small>لحظه‌هایی که ماندگار می‌شوند</small></div></div><div class="actions"><button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته"></button><button class="iconbtn" id="quickSearch" aria-label="جستجو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button></div></header>
 <main>
 <section class="page active" id="homePage">
-<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div></div>
+<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><div class="gem-orbit gem-orbit-a"></div><div class="gem-orbit gem-orbit-b"></div><div class="gem-glow"></div><svg class="hero-gem" viewBox="0 0 180 180" fill="none"><defs><linearGradient id="gemMain" x1="30" y1="20" x2="150" y2="160" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".48" stop-color="#c9d8ff"/><stop offset="1" stop-color="#7797ff"/></linearGradient><linearGradient id="gemSide" x1="48" y1="40" x2="135" y2="145" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#9bb5ff"/></linearGradient></defs><path d="M90 13C101 43 112 57 167 90C112 123 101 137 90 167C79 137 68 123 13 90C68 57 79 43 90 13Z" fill="url(#gemMain)" stroke="#fff" stroke-opacity=".85" stroke-width="2"/><path d="M90 13C83 54 83 126 90 167C97 126 97 54 90 13Z" fill="#6c8cff" fill-opacity=".26"/><path d="M13 90C54 83 126 83 167 90C126 97 54 97 13 90Z" fill="#fff" fill-opacity=".32"/><path d="M90 90C83 98 79 137 90 167C101 137 97 98 90 90Z" fill="#5278e8" fill-opacity=".25"/></svg><span class="gem-twinkle twinkle-one">✦</span><span class="gem-twinkle twinkle-two">✧</span></div></div>
 <div class="stats"><div class="stat"><b id="totalCount">۰</b><span>خاطره ثبت‌شده</span></div><div class="stat"><b id="photoCount">۰</b><span>خاطره دارای رسانه</span></div><div class="stat"><b id="favCount">۰</b><span>خاطره محبوب</span></div></div>
 <div class="section-head"><h3>آخرین خاطرات</h3><button class="btn ghost" id="seeAll">مشاهده همه ←</button></div><div class="memory-grid" id="recentGrid"></div>
 <div class="section-head"><h3>در چنین روزی</h3><span class="muted" style="font-size:11px">از سال‌های گذشته</span></div><div id="onThisDay"></div>
