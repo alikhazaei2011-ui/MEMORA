@@ -153,6 +153,31 @@ input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
  .hero-art>.hero-gem{width:76px!important;height:76px!important}
  .hero-copy{max-width:76%!important}
 }
+
+/* Simple Gemini-like floating sparkle — small and high in the hero */
+.hero-art{
+ left:7%!important;top:14%!important;transform:none!important;
+ width:104px!important;height:104px!important;
+ display:grid!important;place-items:center!important;
+ z-index:2!important;pointer-events:none!important;
+}
+.hero-art>.hero-gem{
+ display:block!important;width:76px!important;height:76px!important;
+ opacity:1!important;visibility:visible!important;
+ filter:drop-shadow(0 5px 12px #9db8ff88)!important;
+ transform-origin:50% 50%;
+ animation:memoraSparkleFloat 4.2s ease-in-out infinite!important;
+}
+.hero-art>.gem-orbit,.hero-art>.gem-orbit-b,.hero-art>.gem-glow,
+.hero-art>.gem-twinkle{display:none!important}
+@keyframes memoraSparkleFloat{
+ 0%,100%{transform:translateY(0) rotate(-5deg) scale(1)}
+ 50%{transform:translateY(-7px) rotate(5deg) scale(1.045)}
+}
+@media(max-width:600px){
+ .hero-art{left:7%!important;top:14%!important;width:104px!important;height:104px!important}
+ .hero-art>.hero-gem{width:76px!important;height:76px!important}
+}
 </style>
 </head>
 <body>
@@ -160,18 +185,14 @@ input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
 <header class="top"><div class="brand"><div class="logo" aria-label="MEMORA"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="12" width="27" height="27" rx="7" fill="white" fill-opacity=".42"/><rect x="13" y="8" width="27" height="30" rx="7" fill="white"/><path d="M19 30V17L26.5 24.5L34 17V30" stroke="#4B68D0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h1>MEMORA</h1><small>لحظه‌هایی که ماندگار می‌شوند</small></div></div><div class="actions"><button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته"></button><button class="iconbtn" id="quickSearch" aria-label="جستجو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button></div></header>
 <main>
 <section class="page active" id="homePage">
-<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><div class="gem-orbit gem-orbit-a"></div><div class="gem-orbit gem-orbit-b"></div><div class="gem-glow"></div><svg class="hero-gem" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><div class="gem-orbit gem-orbit-a"></div><div class="gem-orbit gem-orbit-b"></div><div class="gem-glow"></div><svg class="hero-gem" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
- <linearGradient id="diamondStroke" x1="43" y1="20" x2="139" y2="157" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".48" stop-color="#C8D9FF"/><stop offset="1" stop-color="#82A5FF"/></linearGradient>
- <filter id="diamondGlow" x="0" y="0" width="180" height="180" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="5"/></filter>
+ <linearGradient id="gemFill" x1="34" y1="18" x2="146" y2="162" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".42" stop-color="#CFE0FF"/><stop offset="1" stop-color="#7197FF"/></linearGradient>
+ <linearGradient id="gemShade" x1="90" y1="24" x2="90" y2="158" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#6F91F4" stop-opacity=".08"/></linearGradient>
 </defs>
-<path d="M90 20 137 61 151 91 91 157 29 91 43 61 90 20Z" stroke="#9BB7FF" stroke-width="8" stroke-linejoin="round" opacity=".28" filter="url(#diamondGlow)"/>
-<path d="M90 20 137 61 151 91 91 157 29 91 43 61 90 20Z" stroke="url(#diamondStroke)" stroke-width="3.2" stroke-linejoin="round"/>
-<path d="M90 20 90 81M43 61 90 81 137 61M29 91 90 81 151 91M90 81 91 157" stroke="#EAF0FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
-<path d="M90 20 82 8M90 20 99 5M90 20 105 13" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
-<path d="M22 39 26 48 35 52 26 56 22 65 18 56 9 52 18 48 22 39Z" fill="#FFFFFF" opacity=".92"/>
-<path d="M151 119 154 126 161 129 154 132 151 139 148 132 141 129 148 126 151 119Z" fill="#BFD0FF"/>
-<circle cx="137" cy="61" r="3" fill="#FFFFFF"/><circle cx="43" cy="61" r="3" fill="#FFFFFF"/>
+<path d="M90 9C101 55 115 69 171 90C115 111 101 125 90 171C79 125 65 111 9 90C65 69 79 55 90 9Z" fill="url(#gemFill)"/>
+<path d="M90 9C95 55 104 76 171 90C104 104 95 125 90 171C85 125 76 104 9 90C76 76 85 55 90 9Z" fill="url(#gemShade)"/>
+<path d="M90 18C98 59 111 73 160 90C111 107 98 121 90 162C82 121 69 107 20 90C69 73 82 59 90 18Z" fill="none" stroke="#FFFFFF" stroke-opacity=".72" stroke-width="1.5"/>
 </svg><span class="gem-twinkle twinkle-one">✦</span><span class="gem-twinkle twinkle-two">✧</span></div></div>
 <div class="stats"><div class="stat"><b id="totalCount">۰</b><span>خاطره ثبت‌شده</span></div><div class="stat"><b id="photoCount">۰</b><span>خاطره دارای رسانه</span></div><div class="stat"><b id="favCount">۰</b><span>خاطره محبوب</span></div></div>
 <div class="section-head"><h3>آخرین خاطرات</h3><button class="btn ghost" id="seeAll">مشاهده همه ←</button></div><div class="memory-grid" id="recentGrid"></div>
