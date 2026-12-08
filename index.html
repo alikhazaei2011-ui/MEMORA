@@ -91,6 +91,25 @@ button,input,textarea,select{font-family:'Sora','Vazirmatn',sans-serif}.app{max-
  .hero-art>.gem-glow{width:82px!important;height:82px!important}
  .hero-copy{max-width:74%!important}
 }
+
+/* Consistent Persian typography across the entire app */
+html,body,*:not(.brand h1):not(.logo):not(.logo *){
+ font-family:'Vazirmatn',sans-serif!important;
+}
+input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
+.brand h1,.logo{font-family:'Sora','Vazirmatn',sans-serif!important}
+/* Hero artwork: clean luminous outline diamond matching the reference sketch */
+.hero-art{display:grid!important;visibility:visible!important;opacity:1!important;left:5%!important;width:210px!important;height:205px!important;z-index:1!important;pointer-events:none!important}
+.hero-art>.gem-orbit,.hero-art>.gem-glow{display:block!important;visibility:visible!important;opacity:.5!important}
+.hero-art>.hero-gem{display:block!important;visibility:visible!important;opacity:1!important;width:145px!important;height:145px!important;position:relative!important;z-index:2!important;filter:drop-shadow(0 10px 19px #b8ccff88)!important;animation:gemFloat 5s ease-in-out infinite}
+@media(max-width:600px){
+ .hero-art{left:5px!important;width:150px!important;height:165px!important;top:50%!important}
+ .hero-art>.hero-gem{width:116px!important;height:116px!important}
+ .hero-art>.gem-orbit{width:130px!important;height:130px!important}
+ .hero-art>.gem-orbit-b{width:104px!important;height:104px!important}
+ .hero-art>.gem-glow{width:82px!important;height:82px!important}
+ .hero-copy{max-width:74%!important}
+}
 </style>
 </head>
 <body>
@@ -100,23 +119,16 @@ button,input,textarea,select{font-family:'Sora','Vazirmatn',sans-serif}.app{max-
 <section class="page active" id="homePage">
 <div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><div class="gem-orbit gem-orbit-a"></div><div class="gem-orbit gem-orbit-b"></div><div class="gem-glow"></div><svg class="hero-gem" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
- <linearGradient id="crystalEdge" x1="37" y1="22" x2="146" y2="157" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".48" stop-color="#BFD1FF"/><stop offset="1" stop-color="#7698FF"/></linearGradient>
- <linearGradient id="crystalFace" x1="59" y1="35" x2="128" y2="146" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".92"/><stop offset=".52" stop-color="#91B0FF" stop-opacity=".58"/><stop offset="1" stop-color="#4268D8" stop-opacity=".22"/></linearGradient>
- <linearGradient id="crystalSide" x1="89" y1="31" x2="145" y2="137" gradientUnits="userSpaceOnUse"><stop stop-color="#DDE7FF" stop-opacity=".9"/><stop offset="1" stop-color="#5279E8" stop-opacity=".32"/></linearGradient>
- <filter id="crystalShadow" x="4" y="3" width="172" height="174" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
+ <linearGradient id="diamondStroke" x1="43" y1="20" x2="139" y2="157" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".48" stop-color="#C8D9FF"/><stop offset="1" stop-color="#82A5FF"/></linearGradient>
+ <filter id="diamondGlow" x="0" y="0" width="180" height="180" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<path d="M90 15 139 47 157 91 91 163 23 91 42 47 90 15Z" fill="#9AB5FF" fill-opacity=".42" filter="url(#crystalShadow)"/>
-<path d="M90 17 139 47 157 91 91 163 23 91 42 47 90 17Z" fill="url(#crystalFace)" stroke="url(#crystalEdge)" stroke-width="3" stroke-linejoin="round"/>
-<path d="M90 17 90 83 42 47 90 17Z" fill="#FFFFFF" fill-opacity=".26"/>
-<path d="M90 17 139 47 90 83V17Z" fill="#FFFFFF" fill-opacity=".43"/>
-<path d="M42 47 90 83 23 91 42 47Z" fill="#8FAEFF" fill-opacity=".42"/>
-<path d="M139 47 157 91 90 83 139 47Z" fill="#DCE6FF" fill-opacity=".36"/>
-<path d="M23 91 90 83 91 163 23 91Z" fill="#7397F5" fill-opacity=".34"/>
-<path d="M90 83 157 91 91 163 90 83Z" fill="#4169D7" fill-opacity=".32"/>
-<path d="M42 47 90 83 139 47M23 91 90 83 157 91M90 17 90 83 91 163" stroke="#FFFFFF" stroke-opacity=".78" stroke-width="1.7" stroke-linejoin="round"/>
-<path d="M31 38 38 22M145 31 151 20" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-<path d="M20 55 23 61 29 64 23 67 20 73 17 67 11 64 17 61 20 55Z" fill="#FFFFFF"/>
-<path d="M151 119 154 125 160 128 154 131 151 137 148 131 142 128 148 125 151 119Z" fill="#C9D8FF"/>
+<path d="M90 20 137 61 151 91 91 157 29 91 43 61 90 20Z" stroke="#9BB7FF" stroke-width="8" stroke-linejoin="round" opacity=".28" filter="url(#diamondGlow)"/>
+<path d="M90 20 137 61 151 91 91 157 29 91 43 61 90 20Z" stroke="url(#diamondStroke)" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M90 20 90 81M43 61 90 81 137 61M29 91 90 81 151 91M90 81 91 157" stroke="#EAF0FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
+<path d="M90 20 82 8M90 20 99 5M90 20 105 13" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M22 39 26 48 35 52 26 56 22 65 18 56 9 52 18 48 22 39Z" fill="#FFFFFF" opacity=".92"/>
+<path d="M151 119 154 126 161 129 154 132 151 139 148 132 141 129 148 126 151 119Z" fill="#BFD0FF"/>
+<circle cx="137" cy="61" r="3" fill="#FFFFFF"/><circle cx="43" cy="61" r="3" fill="#FFFFFF"/>
 </svg><span class="gem-twinkle twinkle-one">✦</span><span class="gem-twinkle twinkle-two">✧</span></div></div>
 <div class="stats"><div class="stat"><b id="totalCount">۰</b><span>خاطره ثبت‌شده</span></div><div class="stat"><b id="photoCount">۰</b><span>خاطره دارای رسانه</span></div><div class="stat"><b id="favCount">۰</b><span>خاطره محبوب</span></div></div>
 <div class="section-head"><h3>آخرین خاطرات</h3><button class="btn ghost" id="seeAll">مشاهده همه ←</button></div><div class="memory-grid" id="recentGrid"></div>
