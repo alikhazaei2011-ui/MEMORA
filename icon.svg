@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
 <defs><linearGradient id="bg" x1="15" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#7795F4"/><stop offset="1" stop-color="#304CB6"/></linearGradient></defs>
 <rect x="3" y="3" width="122" height="122" rx="35" fill="url(#bg)"/>
+<g transform="translate(14.08 13.2) scale(.78)">
 <rect x="27" y="34" width="59" height="59" rx="15" fill="#DCE5FF" fill-opacity=".55"/>
 <rect x="39" y="25" width="61" height="69" rx="16" fill="#FFFFFF"/>
 <path d="M51 75V43L69.5 61.5L88 43V75" fill="none" stroke="#4967CE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </svg>
