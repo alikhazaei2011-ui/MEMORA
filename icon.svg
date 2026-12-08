@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="bg" x1="18" y1="8" x2="111" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#8FAAFF"/><stop offset=".52" stop-color="#5579E9"/><stop offset="1" stop-color="#304BB5"/></linearGradient><linearGradient id="crystal" x1="35" y1="18" x2="96" y2="111" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".55" stop-color="#E8EEFF"/><stop offset="1" stop-color="#AFC4FF"/></linearGradient></defs>
-<rect x="3" y="3" width="122" height="122" rx="35" fill="url(#bg)"/><circle cx="64" cy="64" r="47" fill="#fff" fill-opacity=".07"/>
-<path d="M64 16C73 42 82 53 112 64C82 75 73 86 64 112C55 86 46 75 16 64C46 53 55 42 64 16Z" fill="url(#crystal)" stroke="#fff" stroke-opacity=".9" stroke-width="2"/>
-<path d="M64 16C59 42 59 86 64 112C69 86 69 42 64 16Z" fill="#7898f5" fill-opacity=".5"/><path d="M16 64C42 59 86 59 112 64C86 69 42 69 16 64Z" fill="#fff" fill-opacity=".42"/><path d="M64 64C58 70 55 86 64 112C73 86 70 70 64 64Z" fill="#5477df" fill-opacity=".25"/>
-<path d="m100 25 2.8 6.2L109 34l-6.2 2.8L100 43l-2.8-6.2L91 34l6.2-2.8L100 25Z" fill="#fff" fill-opacity=".95"/></svg>
+<defs><linearGradient id="bg" x1="15" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#7795F4"/><stop offset="1" stop-color="#304CB6"/></linearGradient></defs>
+<rect x="3" y="3" width="122" height="122" rx="35" fill="url(#bg)"/>
+<rect x="27" y="34" width="59" height="59" rx="15" fill="#DCE5FF" fill-opacity=".55"/>
+<rect x="39" y="25" width="61" height="69" rx="16" fill="#FFFFFF"/>
+<path d="M51 75V43L69.5 61.5L88 43V75" fill="none" stroke="#4967CE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
