@@ -154,38 +154,35 @@ input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
  .hero-copy{max-width:76%!important}
 }
 
-/* Simple Gemini-like floating sparkle — small and high in the hero */
+/* Final compact Gemini sparkle: no legacy line-orbit elements */
 .hero-art{
- left:7%!important;top:10%!important;transform:none!important;
- width:88px!important;height:88px!important;
+ left:7%!important;top:8%!important;transform:none!important;
+ width:72px!important;height:72px!important;
  display:grid!important;place-items:center!important;
  z-index:2!important;pointer-events:none!important;
 }
 .hero-art>.hero-gem{
- display:block!important;width:62px!important;height:62px!important;
+ display:block!important;width:48px!important;height:48px!important;
  opacity:1!important;visibility:visible!important;
- filter:drop-shadow(0 5px 12px #9db8ff88)!important;
+ filter:drop-shadow(0 4px 9px #9db8ff88)!important;
  transform-origin:50% 50%;
  animation:memoraSparkleFloat 4.2s ease-in-out infinite!important;
 }
-.hero-art>.gem-orbit,.hero-art>.gem-orbit-b,.hero-art>.gem-glow,
-.hero-art>.gem-twinkle{display:none!important}
 @keyframes memoraSparkleFloat{
  0%,100%{transform:translateY(0) rotate(-5deg) scale(1)}
- 50%{transform:translateY(-7px) rotate(5deg) scale(1.045)}
+ 50%{transform:translateY(-5px) rotate(5deg) scale(1.04)}
 }
 @media(max-width:600px){
- .hero-art{left:7%!important;top:10%!important;width:88px!important;height:88px!important}
- .hero-art>.hero-gem{width:62px!important;height:62px!important}
-}
-</style>
+ .hero-art{left:7%!important;top:8%!important;width:72px!important;height:72px!important}
+ .hero-art>.hero-gem{width:48px!important;height:48px!important}
+}</style>
 </head>
 <body>
 <div class="app">
 <header class="top"><div class="brand"><div class="logo" aria-label="MEMORA"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="12" width="27" height="27" rx="7" fill="white" fill-opacity=".42"/><rect x="13" y="8" width="27" height="30" rx="7" fill="white"/><path d="M19 30V17L26.5 24.5L34 17V30" stroke="#4B68D0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h1>MEMORA</h1><small>لحظه‌هایی که ماندگار می‌شوند</small></div></div><div class="actions"><button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته"></button><button class="iconbtn" id="quickSearch" aria-label="جستجو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button></div></header>
 <main>
 <section class="page active" id="homePage">
-<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><div class="gem-orbit gem-orbit-a"></div><div class="gem-orbit gem-orbit-b"></div><div class="gem-glow"></div><svg class="hero-gem" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<div class="hero"><div class="hero-copy"><div class="eyebrow" id="todayLabel">دفتر لحظه‌های تو</div><h2>لحظه‌ها را برای همیشه نگه دار</h2><p>عکس‌ها، ویدیوها و داستان‌های کوچک زندگی‌ات؛ همه در یک جای امن و شخصی.</p><button class="btn primary hero-cta" type="button" id="heroAdd">＋ ثبت یک خاطره</button></div><div class="hero-art" aria-hidden="true"><svg class="hero-gem" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
  <linearGradient id="gemFill" x1="34" y1="18" x2="146" y2="162" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".42" stop-color="#CFE0FF"/><stop offset="1" stop-color="#7197FF"/></linearGradient>
  <linearGradient id="gemShade" x1="90" y1="24" x2="90" y2="158" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#6F91F4" stop-opacity=".08"/></linearGradient>
