@@ -122,6 +122,37 @@ input,textarea,select,button{font-family:'Vazirmatn',sans-serif!important}
  .hero-art>svg.hero-gem{width:128px!important;height:128px!important}
  .hero-copy{max-width:76%!important}
 }
+
+/* User-requested final placement: small crystal, high in the empty left area */
+.hero-art{
+ left:7%!important;
+ top:15%!important;
+ transform:none!important;
+ width:112px!important;
+ height:112px!important;
+ display:grid!important;
+ place-items:center!important;
+ z-index:1!important;
+}
+.hero-art>.hero-gem{
+ width:82px!important;
+ height:82px!important;
+ filter:drop-shadow(0 5px 10px #a9c1ff66)!important;
+ animation:none!important;
+}
+.hero-art>.gem-orbit,
+.hero-art>.gem-glow{display:none!important}
+@media(max-width:600px){
+ .hero-art{
+  left:7%!important;
+  top:14%!important;
+  width:104px!important;
+  height:104px!important;
+  transform:none!important;
+ }
+ .hero-art>.hero-gem{width:76px!important;height:76px!important}
+ .hero-copy{max-width:76%!important}
+}
 </style>
 </head>
 <body>
